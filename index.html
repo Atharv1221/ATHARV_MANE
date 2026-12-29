@@ -446,3 +446,4 @@ let ticking=false;function updateProgress(){const journey=document.getElementByI
 const coreWrap=document.querySelector('.core-wrap');if(matchMedia('(prefers-reduced-motion: no-preference)').matches){coreWrap.addEventListener('pointermove',event=>{const r=coreWrap.getBoundingClientRect();coreWrap.style.setProperty('--px',`${(event.clientX-r.left-r.width/2)/r.width*10}px`);coreWrap.style.setProperty('--py',`${(event.clientY-r.top-r.height/2)/r.height*10}px`)});coreWrap.addEventListener('pointerleave',()=>{coreWrap.style.setProperty('--px','0px');coreWrap.style.setProperty('--py','0px')});}
 
 </script></body></html>
+
